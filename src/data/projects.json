@@ -1,5 +1,33 @@
 [
   {
+    "n": "Physiora — Physiotherapy & Rehab Clinic WordPress Theme",
+    "c": "wp",
+    "t": "WordPress",
+    "l": "Modern multipage theme for physiotherapy and rehab clinics",
+    "imgs": [
+      "/images/galleries/physiora-g1.webp",
+      "/images/galleries/physiora-g2.webp",
+      "/images/galleries/physiora-g3.webp",
+      "/images/galleries/physiora-g4.webp",
+      "/images/galleries/physiora-g5.webp",
+      "/images/galleries/physiora-g6.webp"
+    ],
+    "cover": "/images/galleries/physiora-g1.webp",
+    "d": "Physiora is a modern multipage WordPress theme for physiotherapy and rehab clinics. Deep teal design with an interactive Find your care path quiz, 10 services with booking, team profiles, pricing and direct billing, live open/closed status, testimonials, FAQ and gallery.",
+    "s": [
+      "WordPress",
+      "PHP",
+      "Gutenberg",
+      "FSE",
+      "Responsive Design"
+    ],
+    "u": "https://github.com/nourhb/physiora-wordpress-theme",
+    "tone": "#0f766e",
+    "id": "p70",
+    "date": "2026-12-08",
+    "featured": true
+  },
+  {
     "n": "Quinte Smiles Dental Centre",
     "c": "wp",
     "t": "WordPress",
