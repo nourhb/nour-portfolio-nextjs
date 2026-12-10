@@ -1,8 +1,8 @@
 "use client";
 
 import { useEffect } from "react";
-import { markup } from "@/content/markup";
 import { startPortfolio } from "@/lib/experience";
+import { renderPortfolioMarkup } from "@/lib/render-archive";
 import projects from "@/data/projects.json";
 
 declare global {
@@ -18,6 +18,6 @@ export function Portfolio() {
   }, []);
 
   return (
-    <div suppressHydrationWarning dangerouslySetInnerHTML={{ __html: markup }} />
+    <div suppressHydrationWarning dangerouslySetInnerHTML={{ __html: renderPortfolioMarkup() }} />
   );
 }
