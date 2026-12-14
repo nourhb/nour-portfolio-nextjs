@@ -1,5 +1,33 @@
 [
   {
+    "n": "Voyara — Travel Agency WordPress Theme",
+    "c": "wp",
+    "t": "WordPress",
+    "l": "Modern multipage theme for travel agencies and honeymoon planners",
+    "imgs": [
+      "/images/galleries/voyara-g1.webp",
+      "/images/galleries/voyara-g2.webp",
+      "/images/galleries/voyara-g3.webp",
+      "/images/galleries/voyara-g4.webp",
+      "/images/galleries/voyara-g5.webp",
+      "/images/galleries/voyara-g6.webp"
+    ],
+    "cover": "/images/galleries/voyara-g1.webp",
+    "d": "Voyara is a modern multipage WordPress theme for travel agencies and tour planners. Warm ivory and ocean teal editorial design with an interactive trip finder quiz, 9 bookable trips with day-by-day itinerary modals, planning packages, advisor team, traveller stories, live open/closed status, FAQ and gallery.",
+    "s": [
+      "WordPress",
+      "PHP",
+      "Gutenberg",
+      "FSE",
+      "Responsive Design"
+    ],
+    "u": "https://github.com/nourhb/voyara-wordpress-theme",
+    "tone": "#0e7c7b",
+    "id": "p71",
+    "date": "2026-12-14",
+    "featured": true
+  },
+  {
     "n": "Physiora — Physiotherapy & Rehab Clinic WordPress Theme",
     "c": "wp",
     "t": "WordPress",
