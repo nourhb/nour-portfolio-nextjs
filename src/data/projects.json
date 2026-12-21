@@ -25,7 +25,7 @@
     "tone": "#0e9f6e",
     "id": "p72",
     "date": "2026-12-21",
-    "featured": true
+    "featured": 9
   },
   {
     "n": "Voyara — Travel Agency WordPress Theme",
@@ -53,7 +53,7 @@
     "tone": "#0e7c7b",
     "id": "p71",
     "date": "2026-12-14",
-    "featured": true
+    "featured": 10
   },
   {
     "n": "Physiora — Physiotherapy & Rehab Clinic WordPress Theme",
@@ -81,7 +81,7 @@
     "tone": "#0f766e",
     "id": "p70",
     "date": "2026-12-08",
-    "featured": true
+    "featured": 11
   },
   {
     "n": "Quinte Smiles Dental Centre",
@@ -110,7 +110,7 @@
     "tone": "#16a34a",
     "id": "p69",
     "date": "2026-11-18",
-    "featured": true
+    "featured": 12
   },
   {
     "n": "Cloud Cost Optimizer",
@@ -164,7 +164,7 @@
     "tone": "#f59e0b",
     "id": "p62",
     "date": "2026-10-13",
-    "featured": true
+    "featured": 13
   },
   {
     "n": "Cafelia — Café WordPress Theme",
@@ -191,7 +191,7 @@
     "tone": "#c68b4e",
     "id": "p61",
     "date": "2026-10-13",
-    "featured": true
+    "featured": 14
   },
   {
     "n": "Salonia — Beauty Salon WordPress Theme",
@@ -218,7 +218,7 @@
     "tone": "#e8b4b8",
     "id": "p60",
     "date": "2026-10-13",
-    "featured": true
+    "featured": 15
   },
   {
     "n": "Fitvia — Fitness WordPress Theme",
@@ -245,7 +245,7 @@
     "tone": "#a3e635",
     "id": "p59",
     "date": "2026-10-13",
-    "featured": true
+    "featured": 16
   },
   {
     "n": "Restoria — Restaurant WordPress Theme",
@@ -272,7 +272,7 @@
     "tone": "#c2410c",
     "id": "p58",
     "date": "2026-10-13",
-    "featured": true
+    "featured": 17
   },
   {
     "n": "Hotelia — Hotel WordPress Theme",
@@ -284,7 +284,7 @@
     "tone": "#7c3aed",
     "id": "p51",
     "date": "2026-10-09",
-    "featured": true,
+    "featured": 18,
     "imgs": [
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/screenshot-7.png",
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/hotelia-ui-01-hero.png",
@@ -312,7 +312,7 @@
     "tone": "#65a30d",
     "id": "p50",
     "date": "2026-10-09",
-    "featured": true,
+    "featured": 19,
     "imgs": [
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/screenshot-8.png",
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/veteria-ui-01-hero.png",
@@ -340,7 +340,7 @@
     "tone": "#d97706",
     "id": "p49",
     "date": "2026-10-09",
-    "featured": true,
+    "featured": 20,
     "imgs": [
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/buildora-ui-01-hero.png",
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/buildora-ui-02-services.png",
@@ -367,7 +367,7 @@
     "tone": "#0d9488",
     "id": "p48",
     "date": "2026-10-09",
-    "featured": true,
+    "featured": 21,
     "imgs": [
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/dentavia-ui-01-hero.png",
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/dentavia-ui-02-treatments.png",
@@ -394,7 +394,7 @@
     "tone": "#1e3a5f",
     "id": "p47",
     "date": "2026-10-09",
-    "featured": true,
+    "featured": 22,
     "imgs": [
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/lexoria-ui-01-hero.png",
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/lexoria-ui-03-testimonials.png",
@@ -421,7 +421,7 @@
     "tone": "#ea580c",
     "id": "p46",
     "date": "2026-10-09",
-    "featured": true,
+    "featured": 23,
     "imgs": [
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/fixora-ui-01-hero.png",
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/fixora-ui-02-hero-alt.png",
@@ -459,7 +459,7 @@
     "tone": "#22d3ee",
     "id": "p63",
     "date": "2026-10-13",
-    "featured": 0
+    "featured": 2
   },
   {
     "n": "Zero-Trust Supply Chain",
@@ -482,7 +482,7 @@
     "tone": "#34d399",
     "id": "p64",
     "date": "2026-10-13",
-    "featured": 0
+    "featured": 3
   },
   {
     "n": "DevSecOps PaaS",
@@ -505,7 +505,7 @@
     "tone": "#38bdf8",
     "id": "p65",
     "date": "2026-10-13",
-    "featured": 0
+    "featured": 4
   },
   {
     "n": "AWS Next Express",
@@ -528,7 +528,7 @@
     "tone": "#ff9900",
     "id": "p66",
     "date": "2026-10-13",
-    "featured": 0
+    "featured": 5
   },
   {
     "n": "CloudLinkedIn Agent",
@@ -551,7 +551,7 @@
     "tone": "#0ea5e9",
     "id": "p67",
     "date": "2026-10-13",
-    "featured": 0
+    "featured": 6
   },
   {
     "n": "Maqss — Barbershop WordPress Theme",
@@ -581,7 +581,7 @@
     "tone": "#f59e0b",
     "id": "p01",
     "date": "2026-10-06",
-    "featured": 1
+    "featured": 24
   },
   {
     "n": "Bloom — Kindergarten WordPress Theme",
@@ -611,7 +611,7 @@
     "tone": "#fbbf24",
     "id": "p02",
     "date": "2026-10-06",
-    "featured": 2
+    "featured": 25
   },
   {
     "n": "Nexus — Gaming Platform WordPress Theme",
@@ -641,7 +641,7 @@
     "tone": "#22d3ee",
     "id": "p03",
     "date": "2026-10-06",
-    "featured": 3
+    "featured": 26
   },
   {
     "n": "Noura — WordPress Block Theme",
@@ -669,7 +669,7 @@
     "tone": "#f59e0b",
     "id": "p04",
     "date": "2026-10-06",
-    "featured": 4,
+    "featured": 27,
     "l": ""
   },
   {
@@ -699,7 +699,7 @@
     "tone": "#ff6b1a",
     "id": "p05",
     "date": "2026-10-06",
-    "featured": 5,
+    "featured": 28,
     "l": ""
   },
   {
@@ -729,7 +729,7 @@
     "tone": "#d5ad55",
     "id": "p06",
     "date": "2026-10-06",
-    "featured": 6,
+    "featured": 29,
     "l": ""
   },
   {
@@ -759,7 +759,7 @@
     "tone": "#e6a6b2",
     "id": "p07",
     "date": "2026-10-06",
-    "featured": 7,
+    "featured": 30,
     "l": ""
   },
   {
@@ -789,7 +789,7 @@
     "tone": "#c5814d",
     "id": "p08",
     "date": "2026-10-06",
-    "featured": 8,
+    "featured": 31,
     "l": ""
   },
   {
@@ -819,7 +819,7 @@
     "tone": "#f0a31a",
     "id": "p09",
     "date": "2026-10-06",
-    "featured": 9,
+    "featured": 32,
     "l": ""
   },
   {
@@ -849,7 +849,7 @@
     "tone": "#93b19b",
     "id": "p10",
     "date": "2026-10-06",
-    "featured": 10,
+    "featured": 33,
     "l": ""
   },
   {
@@ -879,7 +879,7 @@
     "tone": "#54c6c5",
     "id": "p11",
     "date": "2026-10-06",
-    "featured": 11,
+    "featured": 34,
     "l": ""
   },
   {
@@ -1128,7 +1128,7 @@
     "tone": "#a855f7",
     "id": "p19",
     "date": "2024-09-08",
-    "featured": 14,
+    "featured": 36,
     "l": ""
   },
   {
@@ -1603,7 +1603,7 @@
     "tone": "#f59e0b",
     "id": "p41",
     "date": "2026-09-30",
-    "featured": 13,
+    "featured": 35,
     "l": ""
   },
   {
@@ -1625,7 +1625,7 @@
     "tone": "#22d3ee",
     "id": "p42",
     "date": "2026-09-30",
-    "featured": 0,
+    "featured": 8,
     "l": ""
   },
   {
@@ -1654,7 +1654,7 @@
     "tone": "#a855f7",
     "id": "p43",
     "date": "2026-09-30",
-    "featured": 12,
+    "featured": 7,
     "l": ""
   },
   {
