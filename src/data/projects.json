@@ -1,5 +1,33 @@
 [
   {
+    "n": "Purora — Cleaning Services WordPress Theme",
+    "c": "wp",
+    "t": "WordPress",
+    "l": "Modern multipage theme for cleaning companies and maid services",
+    "imgs": [
+      "/images/galleries/purora-g1.webp",
+      "/images/galleries/purora-g2.webp",
+      "/images/galleries/purora-g3.webp",
+      "/images/galleries/purora-g4.webp",
+      "/images/galleries/purora-g5.webp",
+      "/images/galleries/purora-g6.webp"
+    ],
+    "cover": "/images/galleries/purora-g1.webp",
+    "d": "Purora is a modern multipage WordPress theme for cleaning companies and maid services. Fresh pine and emerald design with an instant price estimator, before and after slider, 9 bookable services with checklists, pricing plans, cleaner team profiles, reviews, live open/closed status, FAQ and gallery.",
+    "s": [
+      "WordPress",
+      "PHP",
+      "Gutenberg",
+      "FSE",
+      "Responsive Design"
+    ],
+    "u": "https://github.com/nourhb/purora-wordpress-theme",
+    "tone": "#0e9f6e",
+    "id": "p72",
+    "date": "2026-12-21",
+    "featured": true
+  },
+  {
     "n": "Voyara — Travel Agency WordPress Theme",
     "c": "wp",
     "t": "WordPress",
