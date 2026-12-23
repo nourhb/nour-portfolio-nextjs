@@ -1,5 +1,30 @@
 [
   {
+    "n": "Hamilton Pulse — Weather Intelligence Dashboard",
+    "c": "cloud",
+    "t": "Cloud",
+    "l": "Live weather intelligence for Hamilton and Southern Ontario",
+    "imgs": [
+      "/images/galleries/hamilton-pulse-g1.webp",
+      "/images/galleries/hamilton-pulse-g2.webp",
+      "/images/galleries/hamilton-pulse-g3.webp"
+    ],
+    "cover": "/images/galleries/hamilton-pulse-g1.webp",
+    "d": "Hamilton Pulse turns live hourly weather data for Hamilton, Burlington, Oakville, Brantford, Cambridge, Guelph and Waterloo into clear decisions. A serverless function proxies Open-Meteo open data with edge caching, and the browser computes the insights locally: best outdoor window with an outdoor score, freeze hours, peak rain risk, expected precipitation and strongest wind. Includes an hour by hour explorer over seven metrics and four ranges, a 14 day outlook, and CSV export so every number can be checked. Dark cinematic design with a rotating particle sphere hero and a cursor glare surface. Live at https://hamilton-pulse.vercel.app/.",
+    "s": [
+      "JavaScript",
+      "Vercel Serverless",
+      "Open Data",
+      "Data Visualisation",
+      "Canvas"
+    ],
+    "u": "https://github.com/nourhb/hamilton-pulse",
+    "tone": "#f08634",
+    "id": "p73",
+    "date": "2026-12-23",
+    "featured": 9
+  },
+  {
     "n": "Purora — Cleaning Services WordPress Theme",
     "c": "wp",
     "t": "WordPress",
@@ -25,7 +50,7 @@
     "tone": "#0e9f6e",
     "id": "p72",
     "date": "2026-12-21",
-    "featured": 9
+    "featured": 10
   },
   {
     "n": "Voyara — Travel Agency WordPress Theme",
@@ -53,7 +78,7 @@
     "tone": "#0e7c7b",
     "id": "p71",
     "date": "2026-12-14",
-    "featured": 10
+    "featured": 11
   },
   {
     "n": "Physiora — Physiotherapy & Rehab Clinic WordPress Theme",
@@ -81,7 +106,7 @@
     "tone": "#0f766e",
     "id": "p70",
     "date": "2026-12-08",
-    "featured": 11
+    "featured": 12
   },
   {
     "n": "Quinte Smiles Dental Centre",
@@ -110,7 +135,7 @@
     "tone": "#16a34a",
     "id": "p69",
     "date": "2026-11-18",
-    "featured": 12
+    "featured": 13
   },
   {
     "n": "Cloud Cost Optimizer",
@@ -164,7 +189,7 @@
     "tone": "#f59e0b",
     "id": "p62",
     "date": "2026-10-13",
-    "featured": 13
+    "featured": 14
   },
   {
     "n": "Cafelia — Café WordPress Theme",
@@ -191,7 +216,7 @@
     "tone": "#c68b4e",
     "id": "p61",
     "date": "2026-10-13",
-    "featured": 14
+    "featured": 15
   },
   {
     "n": "Salonia — Beauty Salon WordPress Theme",
@@ -218,7 +243,7 @@
     "tone": "#e8b4b8",
     "id": "p60",
     "date": "2026-10-13",
-    "featured": 15
+    "featured": 16
   },
   {
     "n": "Fitvia — Fitness WordPress Theme",
@@ -245,7 +270,7 @@
     "tone": "#a3e635",
     "id": "p59",
     "date": "2026-10-13",
-    "featured": 16
+    "featured": 17
   },
   {
     "n": "Restoria — Restaurant WordPress Theme",
@@ -272,7 +297,7 @@
     "tone": "#c2410c",
     "id": "p58",
     "date": "2026-10-13",
-    "featured": 17
+    "featured": 18
   },
   {
     "n": "Hotelia — Hotel WordPress Theme",
@@ -284,7 +309,7 @@
     "tone": "#7c3aed",
     "id": "p51",
     "date": "2026-10-09",
-    "featured": 18,
+    "featured": 19,
     "imgs": [
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/screenshot-7.png",
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/hotelia-ui-01-hero.png",
@@ -312,7 +337,7 @@
     "tone": "#65a30d",
     "id": "p50",
     "date": "2026-10-09",
-    "featured": 19,
+    "featured": 20,
     "imgs": [
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/screenshot-8.png",
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/veteria-ui-01-hero.png",
@@ -340,7 +365,7 @@
     "tone": "#d97706",
     "id": "p49",
     "date": "2026-10-09",
-    "featured": 20,
+    "featured": 21,
     "imgs": [
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/buildora-ui-01-hero.png",
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/buildora-ui-02-services.png",
@@ -367,7 +392,7 @@
     "tone": "#0d9488",
     "id": "p48",
     "date": "2026-10-09",
-    "featured": 21,
+    "featured": 22,
     "imgs": [
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/dentavia-ui-01-hero.png",
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/dentavia-ui-02-treatments.png",
@@ -394,7 +419,7 @@
     "tone": "#1e3a5f",
     "id": "p47",
     "date": "2026-10-09",
-    "featured": 22,
+    "featured": 23,
     "imgs": [
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/lexoria-ui-01-hero.png",
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/lexoria-ui-03-testimonials.png",
@@ -421,7 +446,7 @@
     "tone": "#ea580c",
     "id": "p46",
     "date": "2026-10-09",
-    "featured": 23,
+    "featured": 24,
     "imgs": [
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/fixora-ui-01-hero.png",
       "https://nour-el-houda-bouajila.rf.gd/wp-content/uploads/2026/10/fixora-ui-02-hero-alt.png",
@@ -581,7 +606,7 @@
     "tone": "#f59e0b",
     "id": "p01",
     "date": "2026-10-06",
-    "featured": 24
+    "featured": 25
   },
   {
     "n": "Bloom — Kindergarten WordPress Theme",
@@ -611,7 +636,7 @@
     "tone": "#fbbf24",
     "id": "p02",
     "date": "2026-10-06",
-    "featured": 25
+    "featured": 26
   },
   {
     "n": "Nexus — Gaming Platform WordPress Theme",
@@ -641,7 +666,7 @@
     "tone": "#22d3ee",
     "id": "p03",
     "date": "2026-10-06",
-    "featured": 26
+    "featured": 27
   },
   {
     "n": "Noura — WordPress Block Theme",
@@ -669,7 +694,7 @@
     "tone": "#f59e0b",
     "id": "p04",
     "date": "2026-10-06",
-    "featured": 27,
+    "featured": 28,
     "l": ""
   },
   {
@@ -699,7 +724,7 @@
     "tone": "#ff6b1a",
     "id": "p05",
     "date": "2026-10-06",
-    "featured": 28,
+    "featured": 29,
     "l": ""
   },
   {
@@ -729,7 +754,7 @@
     "tone": "#d5ad55",
     "id": "p06",
     "date": "2026-10-06",
-    "featured": 29,
+    "featured": 30,
     "l": ""
   },
   {
@@ -759,7 +784,7 @@
     "tone": "#e6a6b2",
     "id": "p07",
     "date": "2026-10-06",
-    "featured": 30,
+    "featured": 31,
     "l": ""
   },
   {
@@ -789,7 +814,7 @@
     "tone": "#c5814d",
     "id": "p08",
     "date": "2026-10-06",
-    "featured": 31,
+    "featured": 32,
     "l": ""
   },
   {
@@ -819,7 +844,7 @@
     "tone": "#f0a31a",
     "id": "p09",
     "date": "2026-10-06",
-    "featured": 32,
+    "featured": 33,
     "l": ""
   },
   {
@@ -849,7 +874,7 @@
     "tone": "#93b19b",
     "id": "p10",
     "date": "2026-10-06",
-    "featured": 33,
+    "featured": 34,
     "l": ""
   },
   {
@@ -879,7 +904,7 @@
     "tone": "#54c6c5",
     "id": "p11",
     "date": "2026-10-06",
-    "featured": 34,
+    "featured": 35,
     "l": ""
   },
   {
@@ -1128,7 +1153,7 @@
     "tone": "#a855f7",
     "id": "p19",
     "date": "2024-09-08",
-    "featured": 36,
+    "featured": 37,
     "l": ""
   },
   {
@@ -1603,7 +1628,7 @@
     "tone": "#f59e0b",
     "id": "p41",
     "date": "2026-09-30",
-    "featured": 35,
+    "featured": 36,
     "l": ""
   },
   {
